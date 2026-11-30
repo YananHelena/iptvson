@@ -56,6 +56,20 @@
     "match": "exact"
   },
   {
+    "name": "Show TV",
+    "group": "Ulusal",
+    "tvg_id": "ShowTV.tr",
+    "tvg_logo": "https://i.imgur.com/1l7SCCu.png",
+    "aliases": [
+      "Show TV",
+      "SHOW TV"
+    ],
+    "source_name": "Show TV",
+    "source_tvg_id": "ShowTV.tr@SD",
+    "stream_url": "https://rmtftbjlne.turknet.ercdn.net/bpeytmnqyp/showtv/showtv_1080p.m3u8",
+    "match": "exact"
+  },
+  {
     "name": "NOW",
     "group": "Ulusal",
     "tvg_id": "NOW.tr",

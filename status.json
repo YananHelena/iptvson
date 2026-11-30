@@ -1,13 +1,9 @@
 {
-  "updated_at_tr": "2026-11-29T11:23:42+03:00",
+  "updated_at_tr": "2026-11-30T12:34:05+03:00",
   "source_url": "https://iptv-org.github.io/iptv/languages/tur.m3u",
-  "source_entries": 184,
-  "selected_channels": 37,
+  "source_entries": 186,
+  "selected_channels": 38,
   "missing_channels": [
-    {
-      "name": "Show TV",
-      "reason": "missing"
-    },
     {
       "name": "teve2",
       "reason": "missing"

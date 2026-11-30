@@ -2,7 +2,7 @@
   "sources": {
     "dsmart.com.tr": {
       "available_definitions": 100,
-      "mapped_channels": 30
+      "mapped_channels": 31
     },
     "turksatkablo.com.tr": {
       "available_definitions": 177,
@@ -10,11 +10,11 @@
     },
     "digiturk.com.tr": {
       "available_definitions": 112,
-      "mapped_channels": 35
+      "mapped_channels": 36
     },
     "tvplus.com.tr": {
       "available_definitions": 150,
-      "mapped_channels": 36
+      "mapped_channels": 37
     }
   },
   "channels": {
@@ -112,6 +112,32 @@
           "site_id": "89",
           "source_name": "STAR TV",
           "source_xmltv_id": "StarTV.tr@SD",
+          "match_reason": "id+name",
+          "match_score": 165.0
+        }
+      }
+    },
+    "ShowTV.tr": {
+      "name": "Show TV",
+      "sources": {
+        "dsmart.com.tr": {
+          "site_id": "58d29bb0eefad3db9c60629b",
+          "source_name": "Show TV",
+          "source_xmltv_id": "ShowTV.tr@SD",
+          "match_reason": "id+name",
+          "match_score": 165.0
+        },
+        "digiturk.com.tr": {
+          "site_id": "294",
+          "source_name": "SHOW TV",
+          "source_xmltv_id": "ShowTV.tr@SD",
+          "match_reason": "id+name",
+          "match_score": 165.0
+        },
+        "tvplus.com.tr": {
+          "site_id": "130",
+          "source_name": "SHOW TV",
+          "source_xmltv_id": "ShowTV.tr@SD",
           "match_reason": "id+name",
           "match_score": 165.0
         }
