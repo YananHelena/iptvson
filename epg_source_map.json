@@ -2,19 +2,19 @@
   "sources": {
     "dsmart.com.tr": {
       "available_definitions": 100,
-      "mapped_channels": 31
+      "mapped_channels": 32
     },
     "turksatkablo.com.tr": {
       "available_definitions": 177,
-      "mapped_channels": 34
+      "mapped_channels": 35
     },
     "digiturk.com.tr": {
       "available_definitions": 112,
-      "mapped_channels": 36
+      "mapped_channels": 37
     },
     "tvplus.com.tr": {
       "available_definitions": 150,
-      "mapped_channels": 37
+      "mapped_channels": 38
     }
   },
   "channels": {
@@ -567,6 +567,39 @@
           "site_id": "96",
           "source_name": "BLOOMBERG HT",
           "source_xmltv_id": "BloombergHT.tr@SD",
+          "match_reason": "id+name",
+          "match_score": 165.0
+        }
+      }
+    },
+    "APara.tr": {
+      "name": "A Para",
+      "sources": {
+        "dsmart.com.tr": {
+          "site_id": "5b9fb1eecfef0b35341b7eb7",
+          "source_name": "A Para",
+          "source_xmltv_id": "APara.tr@SD",
+          "match_reason": "id+name",
+          "match_score": 165.0
+        },
+        "turksatkablo.com.tr": {
+          "site_id": "2406",
+          "source_name": "a Para",
+          "source_xmltv_id": "APara.tr@SD",
+          "match_reason": "id+name",
+          "match_score": 165.0
+        },
+        "digiturk.com.tr": {
+          "site_id": "519",
+          "source_name": "A PARA",
+          "source_xmltv_id": "APara.tr@SD",
+          "match_reason": "id+name",
+          "match_score": 165.0
+        },
+        "tvplus.com.tr": {
+          "site_id": "79",
+          "source_name": "A PARA",
+          "source_xmltv_id": "APara.tr@SD",
           "match_reason": "id+name",
           "match_score": 165.0
         }

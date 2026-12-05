@@ -290,6 +290,20 @@
     "match": "exact"
   },
   {
+    "name": "A Para",
+    "group": "Haber",
+    "tvg_id": "APara.tr",
+    "tvg_logo": "https://i.imgur.com/GjHnq0c.png",
+    "aliases": [
+      "A Para",
+      "A PARA"
+    ],
+    "source_name": "A Para",
+    "source_tvg_id": "APara.tr@SD",
+    "stream_url": "https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/apara/apara.m3u8",
+    "match": "exact"
+  },
+  {
     "name": "Halk TV",
     "group": "Haber",
     "tvg_id": "HalkTV.tr",
