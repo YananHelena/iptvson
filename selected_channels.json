@@ -111,7 +111,7 @@
     ],
     "source_name": "360",
     "source_tvg_id": "360.tr@SD",
-    "stream_url": "https://turkmedya-live.ercdn.net/tv360/tv360.m3u8",
+    "stream_url": "https://360tv-live.lg.mncdn.com/tv360_turkmedya/live.m3u8",
     "match": "exact"
   },
   {
@@ -272,7 +272,7 @@
     ],
     "source_name": "24 TV",
     "source_tvg_id": "24TV.tr@SD",
-    "stream_url": "https://turkmedya-live.ercdn.net/tv24/tv24.m3u8",
+    "stream_url": "https://kanal24-live.lg.mncdn.com/kanal24_turkmedya/live.m3u8",
     "match": "exact"
   },
   {
