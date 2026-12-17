@@ -2,19 +2,19 @@
   "sources": {
     "dsmart.com.tr": {
       "available_definitions": 100,
-      "mapped_channels": 32
+      "mapped_channels": 31
     },
     "turksatkablo.com.tr": {
       "available_definitions": 177,
-      "mapped_channels": 35
+      "mapped_channels": 34
     },
     "digiturk.com.tr": {
       "available_definitions": 112,
-      "mapped_channels": 37
+      "mapped_channels": 36
     },
     "tvplus.com.tr": {
       "available_definitions": 150,
-      "mapped_channels": 38
+      "mapped_channels": 37
     }
   },
   "channels": {
@@ -732,39 +732,6 @@
           "site_id": "34",
           "source_name": "TGRT HABER",
           "source_xmltv_id": "TGRTHaber.tr@SD",
-          "match_reason": "id+name",
-          "match_score": 165.0
-        }
-      }
-    },
-    "TVNET.tr": {
-      "name": "TVNET",
-      "sources": {
-        "dsmart.com.tr": {
-          "site_id": "58d29bb0eefad3db9c60629e",
-          "source_name": "TV Net",
-          "source_xmltv_id": "TVNET.tr@SD",
-          "match_reason": "id+compact_name",
-          "match_score": 160.0
-        },
-        "turksatkablo.com.tr": {
-          "site_id": "2905",
-          "source_name": "Tvnet",
-          "source_xmltv_id": "TVNET.tr@SD",
-          "match_reason": "id+name",
-          "match_score": 165.0
-        },
-        "digiturk.com.tr": {
-          "site_id": "222",
-          "source_name": "TVNET",
-          "source_xmltv_id": "TVNET.tr@SD",
-          "match_reason": "id+name",
-          "match_score": 165.0
-        },
-        "tvplus.com.tr": {
-          "site_id": "92",
-          "source_name": "TVNET",
-          "source_xmltv_id": "TVNET.tr@SD",
           "match_reason": "id+name",
           "match_score": 165.0
         }

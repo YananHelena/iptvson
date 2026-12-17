@@ -1,11 +1,11 @@
 {
-  "generated_at_utc": "2026-12-16T12:14:47+00:00",
-  "selected_channels": 39,
-  "channels_with_programmes": 38,
-  "coverage_ratio": 0.9744,
-  "total_programmes": 2069,
+  "generated_at_utc": "2026-12-17T07:02:49+00:00",
+  "selected_channels": 38,
+  "channels_with_programmes": 36,
+  "coverage_ratio": 0.9474,
+  "total_programmes": 1786,
   "sources_used": {
-    "tvplus.com.tr": 38
+    "tvplus.com.tr": 36
   },
   "channels": [
     {
@@ -40,7 +40,7 @@
       "name": "Kanal D",
       "tvg_id": "KanalD.tr",
       "source": "tvplus.com.tr",
-      "programme_count": 11,
+      "programme_count": 23,
       "attempts": [
         {
           "source": "dsmart.com.tr",
@@ -59,14 +59,42 @@
         },
         {
           "source": "tvplus.com.tr",
-          "programmes": 11,
-          "current_or_future_programmes": 11
+          "programmes": 23,
+          "current_or_future_programmes": 23
         }
       ]
     },
     {
       "name": "Star TV",
       "tvg_id": "StarTV.tr",
+      "source": "tvplus.com.tr",
+      "programme_count": 12,
+      "attempts": [
+        {
+          "source": "dsmart.com.tr",
+          "programmes": 0,
+          "current_or_future_programmes": 0
+        },
+        {
+          "source": "turksatkablo.com.tr",
+          "programmes": 0,
+          "current_or_future_programmes": 0
+        },
+        {
+          "source": "digiturk.com.tr",
+          "programmes": 0,
+          "current_or_future_programmes": 0
+        },
+        {
+          "source": "tvplus.com.tr",
+          "programmes": 12,
+          "current_or_future_programmes": 12
+        }
+      ]
+    },
+    {
+      "name": "ATV",
+      "tvg_id": "ATV.tr",
       "source": "tvplus.com.tr",
       "programme_count": 23,
       "attempts": [
@@ -93,10 +121,10 @@
       ]
     },
     {
-      "name": "ATV",
-      "tvg_id": "ATV.tr",
+      "name": "Show TV",
+      "tvg_id": "ShowTV.tr",
       "source": "tvplus.com.tr",
-      "programme_count": 13,
+      "programme_count": 12,
       "attempts": [
         {
           "source": "dsmart.com.tr",
@@ -115,14 +143,42 @@
         },
         {
           "source": "tvplus.com.tr",
-          "programmes": 13,
-          "current_or_future_programmes": 13
+          "programmes": 12,
+          "current_or_future_programmes": 12
         }
       ]
     },
     {
-      "name": "Show TV",
-      "tvg_id": "ShowTV.tr",
+      "name": "NOW",
+      "tvg_id": "NOW.tr",
+      "source": "tvplus.com.tr",
+      "programme_count": 14,
+      "attempts": [
+        {
+          "source": "dsmart.com.tr",
+          "programmes": 0,
+          "current_or_future_programmes": 0
+        },
+        {
+          "source": "turksatkablo.com.tr",
+          "programmes": 0,
+          "current_or_future_programmes": 0
+        },
+        {
+          "source": "digiturk.com.tr",
+          "programmes": 0,
+          "current_or_future_programmes": 0
+        },
+        {
+          "source": "tvplus.com.tr",
+          "programmes": 14,
+          "current_or_future_programmes": 14
+        }
+      ]
+    },
+    {
+      "name": "TV8",
+      "tvg_id": "TV8.tr",
       "source": "tvplus.com.tr",
       "programme_count": 11,
       "attempts": [
@@ -149,66 +205,10 @@
       ]
     },
     {
-      "name": "NOW",
-      "tvg_id": "NOW.tr",
-      "source": "tvplus.com.tr",
-      "programme_count": 13,
-      "attempts": [
-        {
-          "source": "dsmart.com.tr",
-          "programmes": 0,
-          "current_or_future_programmes": 0
-        },
-        {
-          "source": "turksatkablo.com.tr",
-          "programmes": 0,
-          "current_or_future_programmes": 0
-        },
-        {
-          "source": "digiturk.com.tr",
-          "programmes": 0,
-          "current_or_future_programmes": 0
-        },
-        {
-          "source": "tvplus.com.tr",
-          "programmes": 13,
-          "current_or_future_programmes": 13
-        }
-      ]
-    },
-    {
-      "name": "TV8",
-      "tvg_id": "TV8.tr",
-      "source": "tvplus.com.tr",
-      "programme_count": 13,
-      "attempts": [
-        {
-          "source": "dsmart.com.tr",
-          "programmes": 0,
-          "current_or_future_programmes": 0
-        },
-        {
-          "source": "turksatkablo.com.tr",
-          "programmes": 0,
-          "current_or_future_programmes": 0
-        },
-        {
-          "source": "digiturk.com.tr",
-          "programmes": 0,
-          "current_or_future_programmes": 0
-        },
-        {
-          "source": "tvplus.com.tr",
-          "programmes": 13,
-          "current_or_future_programmes": 13
-        }
-      ]
-    },
-    {
       "name": "360",
       "tvg_id": "360.tr",
       "source": "tvplus.com.tr",
-      "programme_count": 17,
+      "programme_count": 19,
       "attempts": [
         {
           "source": "dsmart.com.tr",
@@ -227,8 +227,8 @@
         },
         {
           "source": "tvplus.com.tr",
-          "programmes": 17,
-          "current_or_future_programmes": 17
+          "programmes": 19,
+          "current_or_future_programmes": 19
         }
       ]
     },
@@ -264,7 +264,7 @@
       "name": "CNBC-e",
       "tvg_id": "CNBCe.tr",
       "source": "tvplus.com.tr",
-      "programme_count": 62,
+      "programme_count": 33,
       "attempts": [
         {
           "source": "dsmart.com.tr",
@@ -283,8 +283,8 @@
         },
         {
           "source": "tvplus.com.tr",
-          "programmes": 62,
-          "current_or_future_programmes": 62
+          "programmes": 33,
+          "current_or_future_programmes": 33
         }
       ]
     },
@@ -292,7 +292,7 @@
       "name": "Kanal 7",
       "tvg_id": "Kanal7.tr",
       "source": "tvplus.com.tr",
-      "programme_count": 14,
+      "programme_count": 13,
       "attempts": [
         {
           "source": "dsmart.com.tr",
@@ -311,8 +311,8 @@
         },
         {
           "source": "tvplus.com.tr",
-          "programmes": 14,
-          "current_or_future_programmes": 14
+          "programmes": 13,
+          "current_or_future_programmes": 13
         }
       ]
     },
@@ -320,7 +320,7 @@
       "name": "Beyaz TV",
       "tvg_id": "BeyazTV.tr",
       "source": "tvplus.com.tr",
-      "programme_count": 30,
+      "programme_count": 13,
       "attempts": [
         {
           "source": "dsmart.com.tr",
@@ -339,8 +339,8 @@
         },
         {
           "source": "tvplus.com.tr",
-          "programmes": 30,
-          "current_or_future_programmes": 30
+          "programmes": 13,
+          "current_or_future_programmes": 13
         }
       ]
     },
@@ -348,7 +348,7 @@
       "name": "TRT 2",
       "tvg_id": "TRT2.tr",
       "source": "tvplus.com.tr",
-      "programme_count": 34,
+      "programme_count": 65,
       "attempts": [
         {
           "source": "dsmart.com.tr",
@@ -367,8 +367,8 @@
         },
         {
           "source": "tvplus.com.tr",
-          "programmes": 34,
-          "current_or_future_programmes": 34
+          "programmes": 65,
+          "current_or_future_programmes": 65
         }
       ]
     },
@@ -376,7 +376,7 @@
       "name": "CNN Türk",
       "tvg_id": "CNNTurk.tr",
       "source": "tvplus.com.tr",
-      "programme_count": 57,
+      "programme_count": 48,
       "attempts": [
         {
           "source": "dsmart.com.tr",
@@ -395,8 +395,8 @@
         },
         {
           "source": "tvplus.com.tr",
-          "programmes": 57,
-          "current_or_future_programmes": 57
+          "programmes": 48,
+          "current_or_future_programmes": 48
         }
       ]
     },
@@ -404,7 +404,7 @@
       "name": "NTV",
       "tvg_id": "NTV.tr",
       "source": "tvplus.com.tr",
-      "programme_count": 221,
+      "programme_count": 78,
       "attempts": [
         {
           "source": "dsmart.com.tr",
@@ -423,8 +423,8 @@
         },
         {
           "source": "tvplus.com.tr",
-          "programmes": 221,
-          "current_or_future_programmes": 221
+          "programmes": 78,
+          "current_or_future_programmes": 78
         }
       ]
     },
@@ -460,7 +460,7 @@
       "name": "A Haber",
       "tvg_id": "AHaber.tr",
       "source": "tvplus.com.tr",
-      "programme_count": 20,
+      "programme_count": 22,
       "attempts": [
         {
           "source": "dsmart.com.tr",
@@ -479,8 +479,8 @@
         },
         {
           "source": "tvplus.com.tr",
-          "programmes": 20,
-          "current_or_future_programmes": 20
+          "programmes": 22,
+          "current_or_future_programmes": 22
         }
       ]
     },
@@ -488,7 +488,7 @@
       "name": "TRT Haber",
       "tvg_id": "TRTHaber.tr",
       "source": "tvplus.com.tr",
-      "programme_count": 23,
+      "programme_count": 46,
       "attempts": [
         {
           "source": "dsmart.com.tr",
@@ -507,16 +507,16 @@
         },
         {
           "source": "tvplus.com.tr",
-          "programmes": 23,
-          "current_or_future_programmes": 23
+          "programmes": 46,
+          "current_or_future_programmes": 46
         }
       ]
     },
     {
       "name": "24",
       "tvg_id": "24TV.tr",
-      "source": "tvplus.com.tr",
-      "programme_count": 20,
+      "source": null,
+      "programme_count": 0,
       "attempts": [
         {
           "source": "dsmart.com.tr",
@@ -535,42 +535,14 @@
         },
         {
           "source": "tvplus.com.tr",
-          "programmes": 20,
-          "current_or_future_programmes": 20
+          "programmes": 0,
+          "current_or_future_programmes": 0
         }
       ]
     },
     {
       "name": "Bloomberg HT",
       "tvg_id": "BloombergHT.tr",
-      "source": "tvplus.com.tr",
-      "programme_count": 33,
-      "attempts": [
-        {
-          "source": "dsmart.com.tr",
-          "programmes": 0,
-          "current_or_future_programmes": 0
-        },
-        {
-          "source": "turksatkablo.com.tr",
-          "programmes": 0,
-          "current_or_future_programmes": 0
-        },
-        {
-          "source": "digiturk.com.tr",
-          "programmes": 0,
-          "current_or_future_programmes": 0
-        },
-        {
-          "source": "tvplus.com.tr",
-          "programmes": 33,
-          "current_or_future_programmes": 33
-        }
-      ]
-    },
-    {
-      "name": "A Para",
-      "tvg_id": "APara.tr",
       "source": "tvplus.com.tr",
       "programme_count": 36,
       "attempts": [
@@ -597,10 +569,10 @@
       ]
     },
     {
-      "name": "Halk TV",
-      "tvg_id": "HalkTV.tr",
+      "name": "A Para",
+      "tvg_id": "APara.tr",
       "source": "tvplus.com.tr",
-      "programme_count": 20,
+      "programme_count": 56,
       "attempts": [
         {
           "source": "dsmart.com.tr",
@@ -619,8 +591,36 @@
         },
         {
           "source": "tvplus.com.tr",
-          "programmes": 20,
-          "current_or_future_programmes": 20
+          "programmes": 56,
+          "current_or_future_programmes": 56
+        }
+      ]
+    },
+    {
+      "name": "Halk TV",
+      "tvg_id": "HalkTV.tr",
+      "source": "tvplus.com.tr",
+      "programme_count": 10,
+      "attempts": [
+        {
+          "source": "dsmart.com.tr",
+          "programmes": 0,
+          "current_or_future_programmes": 0
+        },
+        {
+          "source": "turksatkablo.com.tr",
+          "programmes": 0,
+          "current_or_future_programmes": 0
+        },
+        {
+          "source": "digiturk.com.tr",
+          "programmes": 0,
+          "current_or_future_programmes": 0
+        },
+        {
+          "source": "tvplus.com.tr",
+          "programmes": 10,
+          "current_or_future_programmes": 10
         }
       ]
     },
@@ -656,7 +656,7 @@
       "name": "Haber Global",
       "tvg_id": "HaberGlobal.tr",
       "source": "tvplus.com.tr",
-      "programme_count": 28,
+      "programme_count": 25,
       "attempts": [
         {
           "source": "dsmart.com.tr",
@@ -675,8 +675,8 @@
         },
         {
           "source": "tvplus.com.tr",
-          "programmes": 28,
-          "current_or_future_programmes": 28
+          "programmes": 25,
+          "current_or_future_programmes": 25
         }
       ]
     },
@@ -684,7 +684,7 @@
       "name": "Ekotürk",
       "tvg_id": "Ekoturk.tr",
       "source": "tvplus.com.tr",
-      "programme_count": 31,
+      "programme_count": 24,
       "attempts": [
         {
           "source": "dsmart.com.tr",
@@ -703,8 +703,8 @@
         },
         {
           "source": "tvplus.com.tr",
-          "programmes": 31,
-          "current_or_future_programmes": 31
+          "programmes": 24,
+          "current_or_future_programmes": 24
         }
       ]
     },
@@ -712,7 +712,7 @@
       "name": "TGRT Haber",
       "tvg_id": "TGRTHaber.tr",
       "source": "tvplus.com.tr",
-      "programme_count": 30,
+      "programme_count": 32,
       "attempts": [
         {
           "source": "dsmart.com.tr",
@@ -731,36 +731,8 @@
         },
         {
           "source": "tvplus.com.tr",
-          "programmes": 30,
-          "current_or_future_programmes": 30
-        }
-      ]
-    },
-    {
-      "name": "TVNET",
-      "tvg_id": "TVNET.tr",
-      "source": "tvplus.com.tr",
-      "programme_count": 79,
-      "attempts": [
-        {
-          "source": "dsmart.com.tr",
-          "programmes": 0,
-          "current_or_future_programmes": 0
-        },
-        {
-          "source": "turksatkablo.com.tr",
-          "programmes": 0,
-          "current_or_future_programmes": 0
-        },
-        {
-          "source": "digiturk.com.tr",
-          "programmes": 0,
-          "current_or_future_programmes": 0
-        },
-        {
-          "source": "tvplus.com.tr",
-          "programmes": 79,
-          "current_or_future_programmes": 79
+          "programmes": 32,
+          "current_or_future_programmes": 32
         }
       ]
     },
@@ -824,7 +796,7 @@
       "name": "TRT Spor",
       "tvg_id": "TRTSpor.tr",
       "source": "tvplus.com.tr",
-      "programme_count": 42,
+      "programme_count": 16,
       "attempts": [
         {
           "source": "dsmart.com.tr",
@@ -843,8 +815,8 @@
         },
         {
           "source": "tvplus.com.tr",
-          "programmes": 42,
-          "current_or_future_programmes": 42
+          "programmes": 16,
+          "current_or_future_programmes": 16
         }
       ]
     },
@@ -852,7 +824,7 @@
       "name": "TRT Spor Yıldız",
       "tvg_id": "TRTSporYildiz.tr",
       "source": "tvplus.com.tr",
-      "programme_count": 23,
+      "programme_count": 67,
       "attempts": [
         {
           "source": "dsmart.com.tr",
@@ -871,8 +843,8 @@
         },
         {
           "source": "tvplus.com.tr",
-          "programmes": 23,
-          "current_or_future_programmes": 23
+          "programmes": 67,
+          "current_or_future_programmes": 67
         }
       ]
     },
@@ -880,7 +852,7 @@
       "name": "A Spor",
       "tvg_id": "ASpor.tr",
       "source": "tvplus.com.tr",
-      "programme_count": 13,
+      "programme_count": 15,
       "attempts": [
         {
           "source": "dsmart.com.tr",
@@ -899,8 +871,8 @@
         },
         {
           "source": "tvplus.com.tr",
-          "programmes": 13,
-          "current_or_future_programmes": 13
+          "programmes": 15,
+          "current_or_future_programmes": 15
         }
       ]
     },
@@ -936,7 +908,7 @@
       "name": "TRT Belgesel",
       "tvg_id": "TRTBelgesel.tr",
       "source": "tvplus.com.tr",
-      "programme_count": 37,
+      "programme_count": 33,
       "attempts": [
         {
           "source": "dsmart.com.tr",
@@ -955,8 +927,8 @@
         },
         {
           "source": "tvplus.com.tr",
-          "programmes": 37,
-          "current_or_future_programmes": 37
+          "programmes": 33,
+          "current_or_future_programmes": 33
         }
       ]
     },
@@ -964,7 +936,7 @@
       "name": "TRT Çocuk",
       "tvg_id": "TRTCocuk.tr",
       "source": "tvplus.com.tr",
-      "programme_count": 70,
+      "programme_count": 71,
       "attempts": [
         {
           "source": "dsmart.com.tr",
@@ -983,8 +955,8 @@
         },
         {
           "source": "tvplus.com.tr",
-          "programmes": 70,
-          "current_or_future_programmes": 70
+          "programmes": 71,
+          "current_or_future_programmes": 71
         }
       ]
     },
@@ -1020,7 +992,7 @@
       "name": "Minika GO",
       "tvg_id": "MinikaGo.tr",
       "source": "tvplus.com.tr",
-      "programme_count": 350,
+      "programme_count": 232,
       "attempts": [
         {
           "source": "dsmart.com.tr",
@@ -1039,8 +1011,8 @@
         },
         {
           "source": "tvplus.com.tr",
-          "programmes": 350,
-          "current_or_future_programmes": 350
+          "programmes": 232,
+          "current_or_future_programmes": 232
         }
       ]
     },
@@ -1048,7 +1020,7 @@
       "name": "TRT Müzik",
       "tvg_id": "TRTMuzik.tr",
       "source": "tvplus.com.tr",
-      "programme_count": 65,
+      "programme_count": 99,
       "attempts": [
         {
           "source": "dsmart.com.tr",
@@ -1067,8 +1039,8 @@
         },
         {
           "source": "tvplus.com.tr",
-          "programmes": 65,
-          "current_or_future_programmes": 65
+          "programmes": 99,
+          "current_or_future_programmes": 99
         }
       ]
     },
@@ -1076,7 +1048,7 @@
       "name": "TRT Türk",
       "tvg_id": "TRTTurk.tr",
       "source": "tvplus.com.tr",
-      "programme_count": 69,
+      "programme_count": 77,
       "attempts": [
         {
           "source": "dsmart.com.tr",
@@ -1095,8 +1067,8 @@
         },
         {
           "source": "tvplus.com.tr",
-          "programmes": 69,
-          "current_or_future_programmes": 69
+          "programmes": 77,
+          "current_or_future_programmes": 77
         }
       ]
     }
