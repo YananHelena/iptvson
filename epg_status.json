@@ -1,9 +1,9 @@
 {
-  "updated_at_tr": "2026-12-18T09:26:58+03:00",
+  "updated_at_tr": "2026-12-19T09:03:55+03:00",
   "state": "updated",
   "channels": 38,
-  "channels_with_programmes": 29,
-  "coverage_ratio": 0.7632,
-  "programmes": 1067,
+  "channels_with_programmes": 37,
+  "coverage_ratio": 0.9737,
+  "programmes": 1717,
   "minimum_coverage_ratio": 0.6
 }
