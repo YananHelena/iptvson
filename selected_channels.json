@@ -82,7 +82,7 @@
     ],
     "source_name": "NOW",
     "source_tvg_id": "NOW.tr@SD",
-    "stream_url": "https://uycyyuuzyh.turknet.ercdn.net/nphindgytw/nowtv/nowtv_720p.m3u8",
+    "stream_url": "https://now-tv-m3u8.onrender.com/stream/nowtv.m3u8",
     "match": "exact"
   },
   {
